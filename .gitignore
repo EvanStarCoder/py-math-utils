@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.pyo
+.env
+runs/
+.agent-prompt.md
+.agent-task.md
